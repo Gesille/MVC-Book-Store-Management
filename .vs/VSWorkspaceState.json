@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BookStore",
+    "\\BookStore\\BookStore",
+    "\\BookStore\\BookStore\\obj",
+    "\\BookStore\\BookStore\\obj\\Release",
+    "\\BookStore\\BookStore\\Pages",
+    "\\BookStore\\BookStore\\Views",
+    "\\BookStore\\BookStore\\Views\\Author",
+    "\\BookStore\\BookStore\\Views\\Book"
+  ],
+  "SelectedNode": "\\BookStore\\BookStore\\appsettings.json",
+  "PreviewInSolutionExplorer": false
+}

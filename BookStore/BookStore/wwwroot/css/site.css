@@ -1,0 +1,32 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+.header, .footer {
+    background-color: #20b2aa;
+    padding: 20px;
+}
+
+    .header h1 {
+        font-family: fantasy;
+        color: crimson;
+    }
+
+    .footer h1 {
+        font-family: cursive;
+        color: aliceblue;
+    }
